@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- head
+
+        Purpose:
+        - Title used here shows up in the browser tab
+        - Link to the favicon (small image that appears in the browser tab)
+        - Link to the CSS file (used to style the webpage)
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) (favicon)
+        - [ ] Any time after
+        -->
+
+        <link rel="stylesheet" href="styles.css">
+
+        <title>The Blooming Arts</title>
+        <link rel="icon" href="./img/Palette_icon.png" width="20">
+        <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
+
+    </head>
+    
+    <body>
+    
+        <!-- navbar
+
+        Purpose:
+        - Navigation bar that allows users to jump to different sections of the webpage
+        - Also holds buttons for user settings (dark mode, reduce motion)
+
+        When To Modify:
+        - [ ] Project 4 (REQUIRED FEATURE)
+        - [ ] Project 5 (REQUIRED FEATURE) 
+        - [ ] Project 8 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        -->
+        <div class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#workshops">Workshops</a></li>
+                <li><a href="#links">Links</a></li>
+                <li><a id="theme-button">Change Site's Mode</a></li>
+                <li><a id="motion-button">Reduce Motion OFF</a></li>
+            </ul>
+        </div>
+
+
+        <!-- headings
+
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 3 (REQUIRED FEATURE) 
+        - [ ] Project 4 (REQUIRED FEATURE) 
+        - [ ] Any time after
+        -->
+        
+    
+        
+        <div class="header-container" id="home">
+            <div class="header-top">
+                <img id="header-img" src="./img/Palette_icon.png" width="80">
+                <h1 class="header-name"> The Blooming Arts </h1>
+            </div>
+
+            <h3>Inspire, Learn, and Create Art</h3>
+
+            <div class="header-item">
+                <button class="header-button">Sign In</button>
+                <!-- You must sign up and confirm to be over a certain age to lead or attend workshops. -->
+
+                <button class="header-button">Join Us</button>
+                <!-- Users will be led to a page that shows ways to participate in the event (lead/attend workshops,
+                sponsor the event, provide food/resources, or donate) -->
+            </div>
+        </div>
+
+
+
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+    <div id="about" class="about-container revealable">
+
+        <h2 class="about">About the Event</h2>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/QZQyV9BB50E?si=CV0YEG6Goaa3tv5m"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+
+        <p id="about-text">
+            Ever feel like there are way too many options out there? It is so easy
+            to get overwhelmed by all the ideas floating around and just freeze up.
+            That is exactly why we started The Blooming Arts. We are throwing our very
+            first event this August right here in NYC! We have lined up tons of awesome
+            workshops led by local creatives so you can dive into all kinds of art forms.
+            It is the perfect spot to try something totally new or level up a craft you
+            already love. Most importantly, we are building a welcoming community for
+            absolutely everyone. It is a safe space to just explore, play, and create.
+            Come hang out with us this August (date is undecided) and discover what art is really about!!
+        </p>
+
+    </div>
+
+
+    <div class="expect-container revealable">
+
+        <h3 class="subtitles">What to Expect</h3>
+
+        <h4>Tell me and I forget. Teach me and I remember. Involve me and I learn. - Benjamin Franklin</h4>
+
+        <ul>
+            <li><b>Hands-on workshops</b> <i>led by artists where you’ll create something from start to finish.</i></li>
+            <li><b>All materials provided,</b> <i>plus simple step‑by‑step guidance so you can jump right in even if you’ve never made art before.</i></li>
+            <li><b>A creative community</b> <i>where you can meet people, share ideas, and explore art together.</i></li>
+        </ul>
+
+    </div>
+
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+
+        
+        <h2 id="workshops" class="revealable">Current Workshops</h2>
+        <!-- Current Workshops was Event schedule but Event schedule didn't work for my event-->
+
+        <div class="workshops-container revealable">
+
+            <div class="workshop-item revealable">
+                <img alt="Person doing macrame" src="./img/macrame.webp"  class="workshop-img"/>
+                <h3 class="workshop-text">Textile Arts: Macrame</h3>
+                <p class="workshop-text">
+                    Macrame is a type of weaving that is not quite a popular art form. However, it
+                    is a very beautiful one that allows for eco-friendly crafting. As you
+                    learn the basics of macrame you will get the chance to learn about the
+                    origins of this ancient weaving technique that were first seen in the
+                    carvings of the Babylonians and Assyrians.</p>
+            </div>    
+            
+            <div class="workshop-item revealable">
+                <img alt="Green amigurumi dinosaur" src="./img/amigurumi.jpg" class="workshop-img">
+                <h3 class="workshop-text">Fiber Arts: Amigurumi</h3>
+                <p class="workshop-text">
+                    Amigurumi is the Japanese art of knitting or crocheting yarn creatures
+                    that are stuffed. This workshop is designed for people that know the basic
+                    stitches of crochet but want to learn how the methods to create amigurumi.
+                    There will be 3 different designs you can make which will cover foundational
+                    aspects of this craft, revealing a gateway to many more amigurumis you
+                    can make!
+                </p>
+            </div>       
+
+            <div class="workshop-item revealable">
+                <img alt="A collage of many zines" src="./img/conscious-by-chloe-zine-collection-10.jpg" class="workshop-img"/>
+                <h3 class="workshop-text">Mix Media: Zines</h3>
+                <p class="workshop-text">
+                    Zines are unique self-published and handmade 'magazines' that encourage
+                    storytelling and individuality. In these past five-ish years, zines have
+                    become popular and quite a common craft that many like to do. Zines, can
+                    be about literally anything you want it to be. This workshop will guide you
+                    in making a zine, from brainstorming ideas and finding images to assembling
+                    the zine and making final touches.
+                </p>
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- rsvp [PLACEHOLDER] [ADDED IN UNIT 6] -->
+                
+        <!-- rsvp
+
+        Purpose:
+        - Section for users to sign up for the event
+        - Contains a form for users to input their information, 
+        and a list of other users who have signed up
+
+        When To Modify:
+        - [ ] Project 6 (REQUIRED FEATURE) 
+        - [ ] Project 6 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+
+    <div class="rsvp-container-box revealable">
+
+        <h2 id="rsvp-title">RSVP</h2>
+
+        <p class="rsvp-description">
+            Sign up below to join The Blooming Arts event!
+        </p>
+
+        
+
+        <div class="rsvp-form-wrapper">
+
+            <form id="rsvp-form">
+
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input id="name" type="text" placeholder="Your name">
+                </div>
+
+                <div class="form-row">
+                    <label for="home-state">Hometown</label>
+                    <input id="home-state" type="text" placeholder="Your hometown">
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="Your email">
+                </div>
+
+            </form>
+
+            <button id="rsvp-button">Submit RSVP</button>
+        </div>
+
+        <!-- ⭐ THIS MUST EXIST OR NOTHING SHOWS ⭐ -->
+        <div class="rsvp-participants">
+
+            <p>🎟️ DJ from Texas is joining the crew.</p>
+            <p>🎟️ Amy from New York is joining the crew.</p>
+            <p>🎟️ Teresa from Montana is joining the crew.</p>
+
+            <p id="rsvp-count">🪷 3 people have RSVP'd to this event!</p>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+        <!-- success modal [PLACEHOLDER] [ADDED IN UNIT 9] --> 
+
+
+        <!-- success modal
+
+        Purpose:
+        - Modal that appears when a user successfully signs up for the event
+        - Contains a personalized message and image
+
+        When To Modify:
+        - [ ] Project 9 (REQUIRED FEATURE)
+        - [ ] Project 9 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+
+        <div id="success-modal" class="modal">
+            <div class="modal-container">
+
+                <div class="modal-item">
+                    <p id="modal-text">We can’t wait to create with you!</p>
+                </div>
+
+                <div class="modal-item">
+                    <img id="modal-image" src="./img/Palette_icon.png" alt="Success Icon">
+                    <button id="close-modal-button">Close</button>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+
+
+        <!-- links
+
+        Purpose:
+        - Links to other resources related to the event
+
+        When To Modify:
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+    <h2 id="links" class="revealable">Resource Links</h2>
+
+    <!-- Resource Item 1 -->
+    <div class="resource-item revealable">
+        <a class="block" href="https://www.reddit.com/r/Art/">
+            <article>
+                <h3>Discuss All Things Art With An Online Art Community</h3>
+            </article>
+        </a>
+
+        <p>
+            Reddit is a website/app full of different communities you can join
+            which each have rules for their group. They focus on specific topics that
+            many care about. Join the subreddit for art called r/Art to learn and talk
+            about art. However, there are even more art related subreddits, so make sure
+            to look for those as well.
+        </p>
+    </div>
+
+    <!-- Resource Item 2 -->
+    <div class="resource-item revealable">
+        <a class="block" href="https://magazine.libarts.colostate.edu/article/art-is-an-essential-part-of-the-human-experience/">
+            <article>
+                <h3>Learn About The Value Of Art</h3>
+            </article>
+        </a>
+
+        <p>
+            This is an article written by Shelby Skumanich, a Communications Specialist at
+            Colorado State University. They discuss the importance of art to the individual
+            and the larger society. This event is to promote the significance of experiencing
+            different types of art and so this article aligns with our mission. Keep creating
+            despite what anyone may say!
+        </p>
+    </div>
+
+    <div class="flower-strip">
+        <img src="./img/flower-border.png" alt="Flower Border" class="flower-full">
+    </div>
+
+
+
+    <!-- footer [PLACEHOLDER] [ADDED IN UNIT 3] 
+        Note that these links arent mine, the website will not b published with these (if it ever is published)
+        -->
+         <div class="footer">
+            <a href="mailto:support@bloomingarts.org">Email Us</a> |
+            <a href="https://www.bloomingarts.org">Learn More</a>       
+        </div>
+        <!-- script [PLACEHOLDER] [ADDED IN UNIT 5] -->
+        
+        <script src="index.js"></script>
+    </body>
+</html>

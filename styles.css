@@ -1,0 +1,975 @@
+/*** VSCodeEDU preview fix 
+
+  Purpose:
+  - Fix VSCodeEDU issue that causes a white border to show around
+    the preview window
+
+  When To Modify:
+  - If you change the background color of your webpage, you may need to update this rule too.
+***/
+
+html {
+    scroll-padding-top: 200px;
+    background-color: var(--bg-color);
+    scroll-behavior: smooth;
+}
+
+iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+/*** body ***
+  
+  Purpose:
+  - Add style rules for the body of your webpage
+  - This is useful if you want a rule to apply to EVERYTHING on your page
+    - (Tip: You can always override these rules later in the stylesheet)
+
+  When To Modify:
+  - [ ] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+body {
+    background-color: #f7eef8;
+    font-size: 30px;
+    color: var(--text-color);
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+
+    /* REMOVE the margin that breaks layout */
+    margin: 0;
+
+    /* Keep your spacing using padding instead */
+    padding-top: 120px;     /* space for fixed navbar */
+    padding-bottom: 30px;  /* enough space so footer doesn't hide content */
+    padding-left: 55px;
+    padding-right: 55px;
+}
+
+
+
+
+/*** Text ***
+  
+  Purpose: 
+  - Add style rules for headings (h1-6),
+    paragraphs (p), links (a), and buttons
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+h1 {
+    color: #872f93
+
+}
+
+h2 {
+    color: #872f93    
+}
+
+h3 {
+    color: #34263c    
+}
+
+h4 {
+    color: #34263c    
+}
+
+
+.subtitles {
+    color: #872f93;
+    margin-top: 67px;
+}
+
+p {
+    color: #34263c;
+}
+
+a,
+a * {
+    text-decoration: none;
+    color: #d96278;
+}
+
+a:link {
+    color: #872f93;
+    text-decoration: underline;
+
+}
+
+a:visited {
+    color: #231942;
+}
+
+a:hover {
+    text-decoration: none;
+
+}
+
+a:active {
+    color: #231942;
+}
+
+
+button {
+    /* Example Style, replace with your own! */
+    background-color: #d96278;    /* button color */
+    color: white;               /* text color */
+    border: none;               /* hides the default border */
+    padding: 5px 12px;          /* space between button's text and edge */
+    border-radius: 8px;         /* curved edges instead of square */
+    cursor: pointer;            /* makes the cursor change when over button */
+}
+
+button:hover {
+    background-color: #c24b63
+}
+
+/*** header ***
+  
+  Purpose:
+  - Add style rules for your website's header section
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.header-container { /* Example A: This styles elements with class="header" */
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding-top: 20px;
+    margin-bottom: 50px;
+}
+
+#header-img {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 200px;
+}
+
+.header-button {
+    background-color: #d96278;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    text-align: center;
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.header-item:nth-of-type(1) {
+    flex: 1; /* left side */
+}
+
+.header-item:nth-of-type(2) {
+    flex: 1; /* right side */
+    text-align: right;
+}
+
+
+/* Center the entire header */
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* centers everything horizontally */
+    text-align: center;
+    gap: 10px;             /* spacing between rows */
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+
+/* Row 1: image + name side-by-side */
+.header-top {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center; 
+    gap: 10px;             /* space between image and name */
+}
+
+/* Make the image and name large */
+#header-img {
+    max-width: 300px;          /* adjust size as needed */
+    height: auto;
+}
+
+.header-name {
+    box-shadow: 0px 0px 6px #4d1b54;
+    background-color: #872f93;
+    padding: 20px 20px;   /* THIS increases background size */
+    border-radius: 12px; 
+    font-family: 'Emilys Candy', sans-serif;
+    font-size: 65px;       /* largest text */
+    color: #f9b9c4;
+    margin: 0;
+}
+
+/* Row 2: catch phrase */
+.header-tagline {
+    font-size: 60px;       /* smaller than name */
+    color: #34263c;
+    margin: 0;
+}
+
+/* Row 3: buttons */
+.header-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+
+.header-button {
+    font-size: 20px;       /* smaller buttons */
+    padding: 8px 15px;
+}
+
+
+#theme-button {
+    background-color: #d96278;
+    color: white;
+    padding: 7px ; /* match navbar padding */
+    border-radius: 6px; /* match navbar hover radius */
+    font-size: 25px; /* match navbar font size */
+    font-family: 'Times New Roman', Times, serif;
+    display: block; /* match navbar layout */
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0px 0px 6px #4d1b54;
+}
+
+.reduce-motion .revealable {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+#motion-button {
+    background-color: #d96278;
+    color: white;
+    padding: 7px;
+    border-radius: 6px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0px 0px 6px #4d1b54;
+    cursor: pointer;
+}
+
+.resource-item {
+    margin-bottom: 10px;
+}
+
+.expect-container {
+    background-color: #f7eef8;        /* soft pastel background */
+    padding: 40px 50px;               /* increases background size */
+    border-radius: 20px;              /* rounded corners */
+    max-width: 1100px;                 /* keeps it readable */
+    margin: 60px auto;                /* centers the container */
+    box-shadow: 0px 0px 10px #d9c3e0; /* soft purple shadow */
+    text-align: left;               /* centers headings + quote */
+}
+
+.expect-container ul {
+    text-align: left;                 /* keeps bullet points readable */
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+
+/*** footer ***
+  
+  Purpose:
+  - Add style rules for your website's footer section
+
+  When To Modify:
+  - [ ] Project 3 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+.footer { /* Example B: This styles elements with class="footer" */
+    position: fixed;
+    font-size: 20px;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #ffffff;
+    color: white;
+    text-align: left;
+    padding: 1px;
+    z-index: 1000
+}
+
+/*** Navigation bar (navbar) ***
+  
+  Purpose:
+  - Add style rules for your website's navbar
+
+  When To Modify:
+  - [ ] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.navbar ul {
+    list-style-type: none;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #872f93;
+    padding: 10px;
+    margin: 0;
+    z-index: 1000;
+}
+
+.navbar ul li {
+    float: left;
+    margin: 0 20px;
+}
+
+.navbar ul li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 7px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.navbar ul li a:hover {
+    background-color: #d96278;
+    border-radius: 6px;
+}
+
+
+ul li {
+    padding-bottom: 10px;
+}
+
+/*** About Section ***
+  
+  Purpose:
+  - Add style rules for your website's About section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+.about-container {
+    background-color: #f7eef8;      /* soft background */
+    padding: 40px 40px;             /* increases background size */
+    border-radius: 20px;            /* rounded corners */
+    max-width: 1200px;               /* keeps it from stretching too wide */
+    margin: 100px auto 100px auto;              /* centers the container */
+    box-shadow: 0px 0px 10px #d9c3e0; /* soft shadow */
+    text-align: center;             /* centers text + iframe */
+}
+
+.about {
+    font-size: 60px;
+}
+
+/*** Schedule Section ***
+  
+  Purpose:
+  - Add style rules for your website's Schedule section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+#workshops {
+    margin-top: 67px;
+}
+
+.workshops-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.workshop-item {
+    flex: 1;
+    background-color: #872f93;
+    box-shadow: 0px 0px 4px #4d1b54;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 300px;
+    margin-bottom: 67px;
+}
+
+.workshop-text {
+    font-size: 20px;
+    color: white;
+    word-spacing: 10;
+    line-height: 1.6;
+
+}
+
+.workshop-img {
+    width: 100%;
+    height: auto;
+    max-width: 300px; 
+    border-radius: 10px;
+}
+
+.workshops-container h3 {
+    font-size: 30px;
+}
+
+/*** Links Section ***
+  
+  Purpose:
+  - Add style rules for your website's Links section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+
+
+/*** RSVP [PLACEHOLDER] [ADDED IN UNIT 6] ***/
+
+
+/*** RSVP Section ***
+  
+  Purpose:
+  - Add style rules for your website's RSVP form
+
+  When To Modify:
+  - [ ] Project 6 (REQUIRED FEATURE)
+  - [ ] Project 7 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+#rsvp {
+    padding: 20px;
+}
+
+.rsvp-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+}
+
+.rsvp-para {
+    width: 55%;
+    padding-right: 10px;
+}
+
+.rsvp-participants p {
+    text-align: left;
+}
+
+
+#rsvp-count {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.dark-mode .rsvp-participants p {
+    text-align: left;
+}
+
+.dark-mode #rsvp-count {
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+
+.form-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#rsvp-form {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%; 
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    width: 30%; 
+}
+
+.form-row label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-row input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #872f93;
+    font-size: 16px;
+}
+
+#rsvp-button {
+    background-color: #d96278;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    width: 150px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+#rsvp-button:hover {
+    background-color: #c24b63;
+}
+
+label {
+    color: #330e38;
+}
+
+.error {
+    border-style: solid;
+    border-width: 2px;
+    border-color: #e63946; 
+    background-color: #f8bbd0;
+}
+
+
+
+
+
+/*** Animations [PLACEHOLDER] [ADDED IN UNIT 8] ***/
+
+/*** Animations  ***
+  
+  Purpose:
+  - Add style rules to enable scroll animations for your website
+
+  When To Modify:
+  - [ ] Project 8 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.revealable {
+  --reveal-distance: 150px;
+
+  scroll-margin-top: var(--reveal-distance);
+  opacity: 0;
+  transition: all 2s ease;
+  position: relative;
+  transform: translateY(var(--reveal-distance));
+}
+
+.active {
+  scroll-margin-top: 0px;
+  transform: translateY(0px);
+  opacity: 1;
+}
+
+
+
+
+
+
+/*** Success Modal [PLACEHOLDER] [ADDED IN UNIT 9] ***/
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+
+  background-color: rgba(0,0,0,0.4);
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-container {
+    padding: 50px;
+    width: 55%;
+    background-color: #e2a7b2;
+    color: #231942;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 4px #4d1b54;
+}
+
+#close-modal-button {
+    background-color: #d96278;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+    align-self: center;   /* centers the button horizontally */
+}
+
+#close-modal-button:hover {
+    background-color: #c24b63;
+}
+
+
+.modal-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#modal-image {
+    width: 150px;
+    height: auto;
+    margin-top: 10px;
+}
+
+
+/*** Dark Mode [PLACEHOLDER] [ADDED IN UNIT 5] ***/
+
+/* Default dark mode style */
+.dark-mode {
+    background-color: #73357c;
+}
+
+.dark-mode body {
+    background-color: #73357c;
+}
+
+.dark-mode h1 {
+    color: #da8090;
+}
+
+.dark-mode h2 {
+    color: #da8090;
+}
+
+.dark-mode h3 {
+    color: #f7eef8;
+}
+
+.dark-mode h4 {
+    color: #f7eef8;    
+}
+
+.dark-mode .subtitles {
+    color: #da8090;
+}
+
+.dark-mode p {
+    color: #f7eef8;
+}
+
+.dark-mode .navbar ul {
+    background-color: #4d1455;
+}
+
+.dark-mode a:visited * {
+    color: lightgray;
+}
+
+.dark-mode ul li {
+    color: #f7eef8;
+}
+
+.dark-mode .workshop-item {
+    background-color: #bd77c8;
+    box-shadow: 0px 0px 4px #c8bdc9;
+}
+
+.block {
+    max-width: 600px;
+}
+
+
+.dark-mode .block h3{
+    color: #bd77c8;
+}
+
+.dark-mode a:link {
+    color: #f7eef8;
+    text-decoration: underline;
+
+}
+
+.dark-mode a:visited {
+    color: #231942;
+}
+
+.dark-mode a:hover {
+    text-decoration: none;
+}
+
+.dark-mode a:active {
+    color: #231942;
+}
+
+
+
+.dark-mode .navbar ul li a {
+    text-decoration: none;
+    color: #f7eef8;
+}
+
+.dark-mode .workshop-text {
+    color: #330e38;
+}
+
+.dark-mode #theme-button {
+    box-shadow: 0px 0px 6px #c8bdc9;
+}
+
+.dark-mode #motion-button {
+    box-shadow: 0px 0px 6px #c8bdc9;
+}
+
+.dark-mode label {
+    color: #f7eef8;
+}
+
+.dark-mode .footer a {
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #ffffff;
+    color: #73357c;
+    text-align: left;
+    padding: 1px;
+}
+
+
+
+
+/* Dark mode for About + What to Expect containers */
+.dark-mode .about-container,
+.dark-mode .expect-container {
+    background-color: #4d1455;      /* deep purple */
+    color: #f7eef8;                 /* soft light text */
+    box-shadow: 0px 0px 10px #c8bdc9;
+}
+
+/* Dark mode for headings inside containers */
+.dark-mode .about-container h2,
+.dark-mode .expect-container h3,
+.dark-mode .expect-container h4 {
+    color: #f7eef8;
+}
+
+/* Dark mode for paragraph + list text */
+.dark-mode .about-container p,
+.dark-mode .expect-container ul,
+.dark-mode .expect-container li {
+    color: #f7eef8;
+}
+
+/* Dark mode for the YouTube iframe border (optional aesthetic) */
+.dark-mode .about-container iframe {
+    border: 4px solid #bd77c8;
+    border-radius: 12px;
+}
+
+
+/* RSVP Container (light mode) */
+.rsvp-container-box {
+    background-color: #f7eef8;
+    padding: 40px 50px;
+    border-radius: 20px;
+    max-width: 1200px;
+    margin: 60px auto;
+    box-shadow: 0px 0px 10px #d9c3e0;
+    text-align: center;
+}
+
+.rsvp-description {
+    color: #34263c;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.rsvp-form-wrapper {
+    text-align: left;
+    margin-top: 20px;
+}
+
+/* Light mode error styling */
+.error {
+    border: 3px solid #e63946;
+    background-color: #f8bbd0;
+    box-shadow: 0 0 10px #e63946;
+}
+
+/* Dark mode RSVP container */
+.dark-mode .rsvp-container-box {
+    background-color: #4d1455;
+    color: #f7eef8;
+    box-shadow: 0px 0px 10px #c8bdc9;
+}
+
+.dark-mode .rsvp-container-box h2,
+.dark-mode .rsvp-container-box p {
+    color: #f7eef8;
+}
+
+.dark-mode .rsvp-form-wrapper label {
+    color: #f7eef8;
+}
+
+/* Dark mode inputs */
+.dark-mode #rsvp-form input {
+    background-color: #f7eef8;
+    color: #330e38;
+    border: 1px solid #bd77c8;
+}
+
+/* Dark mode button */
+.dark-mode #rsvp-button {
+    background-color: #bd77c8;
+    color: #330e38;
+    box-shadow: 0px 0px 6px #c8bdc9;
+}
+
+.dark-mode #rsvp-button:hover {
+    background-color: #d9a3e0;
+}
+
+/* Dark mode error styling */
+.dark-mode .error {
+    border: 3px solid #ffb3c6;
+    background-color: #73357c;
+    color: #ffffff;
+    box-shadow: 0 0 12px #ffb3c6;
+}
+
+
+.rsvp-participants p {
+    font-size: 22px;
+    color: #34263c;
+    margin: 10px 0;
+}
+
+.dark-mode .rsvp-participants p {
+    color: #f7eef8;
+}
+
+
+.dark-mode .modal-container p {
+    color: #34263c; /* or your custom color */
+}
+
+.dark-mode .header-name {
+    background-color: #bd77c8;
+    color: #432027;
+    box-shadow: 0px 0px 4px #4d1b54;
+}
+
+/*** Custom Colors (OPTIONAL) ***
+  
+  Purpose:
+  - Use CSS variables to define custom colors for your website
+  - To get you started, we've provided the color scheme used in our example site.
+  - To reference a color variable in your css, use var(--variable-name) in place of a color value
+
+  When To Modify:
+  - [ ] Any time (OPTIONAL)
+***/
+
+/* Flower border container */
+/* Flower border container */
+/* Flower border container */
+
+
+
+.dark-mode h2.about {
+    color: #f9b9c4;   /* soft pink */
+}
+
+.dark-mode h3.subtitles {
+    color: #d9a3e0;   /* pastel lavender */
+}
+
+.dark-mode h2#rsvp-title {
+    color: #ffe3f7;   /* pale rose */
+}
+
+/* Full-width flower strip */
+.flower-strip {
+    width: 100%;
+    margin-top: -10px;   /* pulls flowers closer to the text */
+    margin-bottom: 0;
+    padding: 0;
+}
+
+/* Flower image that ignores body padding */
+.flower-full {
+    width: calc(100% + 110px);  /* 55px left + 55px right */
+    margin-left: -55px;         /* cancel left body padding */
+    height: auto;
+    display: block;
+    opacity: 0.9;
+}
+
+
+
+
+
+:root {
+    /* Light Mode */
+    --text-color: #34263c;
+
+    /* Dark Mode */
+    --bg-color-dark-mode: #3e3377;
+    --text-color-dark-mode: #fff;
+
+    /* Accent Colors */
+    --accent-color-light: #d2cff5;
+    --accent-color-medium: #684fb5;
+    --accent-color-dark: #482f95;
+    --accent-color-darkest: #231942;
+    --accent-color-green: #28eb76;
+
+    /* Error Colors */
+    --error-color: #f8bbd0;
+    --error-color-border: #e63946;
+}
